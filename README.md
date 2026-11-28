@@ -23,48 +23,6 @@ The initial development focuses on file management operations, which will later 
 - Pytest
 - Git and GitHub
 
-## Current Progress
-
-**Week 1 – Initial Development**
-
-- Created the project structure.
-- Implemented basic file listing functionality.
-- Created sample files for testing.
-- Started developing file management tools.
-
-## Project Structure
-
-
-GENAI_PROJECT/
-│
-├── main.py
-├── file_tools.py
-├── test_tools.py
-├── requirements.txt
-└── test_files/
-    ├── certificate.txt
-    └── resume.txt
-
-
-## How to Run
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/challaamrutha/GENAI_PROJECT.git
-```
-
-2. Navigate to the project folder:
-
-```bash
-cd GENAI_PROJECT
-```
-
-3. Run the application:
-
-```bash
-python3 main.py
-```
 
 ## Future Enhancements
 
